@@ -1,0 +1,27 @@
+*{margin: 0px; padding: 0px;}
+body{
+  background-image: url(../ellen-joe-and-bagboo.jpg);
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+.padre{
+  padding: 5px;
+  margin: 5px;
+  height: 558px;
+}
+.titulo li{
+  display: inline;
+  text-decoration:none;
+}
+.contenido{
+   margin: 5px;
+  height: 70%;
+}
+.contenido img{
+   width: 350px;
+  height: 350px;
+}
+.pie{
+  margin: 5px;
+  height:10%;
+}
